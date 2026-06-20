@@ -1,0 +1,18 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts", "mjs"],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": ".e2e-spec.ts$",
+  "setupFiles": ["<rootDir>/setup-env.ts"],
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "transformIgnorePatterns": ["/node_modules/(?!@repo/)"],
+  "moduleNameMapper": {
+    "^@repo/(.*)$": "<rootDir>/../../../packages/$1/src/index.ts",
+    "^(\\.{1,2}/.*)\\.js$": "$1"
+  },
+  "testEnvironmentOptions": {
+    "customExportConditions": ["node", "node-addons", "require", "default"]
+  }
+}
